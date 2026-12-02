@@ -1,0 +1,16 @@
+{
+  "name": "api-adivinanza",
+  "version": "1.0.0",
+  "description": "API REST para administrar partidas de un juego de adivinanzas",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
